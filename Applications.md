@@ -1,1 +1,2 @@
-- [Consume Package Test](https://github.com/rathofcron/ConsumePackageTest)
+- Application 1
+- Application 2
